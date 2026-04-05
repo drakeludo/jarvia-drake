@@ -1,0 +1,9 @@
+openai
+vosk
+pyttsx3
+pyautogui
+psutil
+pygetwindow
+python-dotenv
+pillow
+pycaw

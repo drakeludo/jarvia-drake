@@ -1,0 +1,36 @@
+# Секреты
+.env
+license.json
+subscriptions.json
+
+# Виртуальное окружение
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Логи
+jarvis.log
+conversation_history.json
+
+# Модели (слишком большие для git)
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Примеры конфигов (не секреты)
+!*.example.json
