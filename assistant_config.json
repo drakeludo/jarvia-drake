@@ -1,0 +1,46 @@
+{
+  "assistant_name": "Jarvis",
+  "model": "qwen/qwen3.6-plus:free",
+  "defaults": {
+    "app_launch_delay": 2.5,
+    "typing_interval": 0.02
+  },
+  "speech": {
+    "voice_hint": "david",
+    "tts_rate": 165,
+    "tts_volume": 1.0,
+    "auto_speak": true,
+    "listen_timeout_seconds": 8,
+    "microphone_device_index": 1,
+    "microphone_sample_rate": 44100,
+    "vosk_model_path": "../JarvisAssistant/_internal/models/small/vosk-ru"
+  },
+  "sites": {
+    "ютуб": "https://www.youtube.com",
+    "ютуб музыка": "https://music.youtube.com"
+  },
+  "apps": {
+    "дискорд": {
+      "target": "discord:",
+      "focus_title": "Discord",
+      "launch_delay": 3.0
+    },
+    "браузер": {
+      "target": "https://www.google.com",
+      "focus_title": "Google"
+    }
+  },
+  "playlists": {
+    "мой плейлист": {
+      "url": "https://music.youtube.com/playlist?list=PLp9BFRwZMTrLOARXhngrGUu2FADUFpP0s",
+      "auto_play": false,
+      "launch_delay": 3.0
+    }
+  },
+  "games": {
+    "моя игра": {
+      "target": "steam://rungameid/PUT_YOUR_STEAM_GAME_ID_HERE",
+      "focus_title": ""
+    }
+  }
+}
